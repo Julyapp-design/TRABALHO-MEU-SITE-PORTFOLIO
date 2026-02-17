@@ -1,0 +1,688 @@
+ html{scroll-behavior: smooth;}  
+ 
+ body{ 
+		
+    font-family: 'Alumni Sans SC', sans-serif;
+    color: #000;
+    text-align: left;
+	 box-sizing: border-box;
+    overflow-x: hidden;}
+
+	/* MEIO DA PAGINA */
+	.desktop-5 { 
+    /* min-height: 100vh; */
+    /* padding-bottom: 5rem;  */
+    position: absolute;
+	 top: 100%;
+	 /* right: -7.900px; */
+	left: -10px; 
+	width: 108px;
+	/* padding: 0; */
+    background-color: #FFCCCCCC;
+    /* box-sizing: border-box; */
+    display: flex;
+    flex-direction: column;}
+
+	/* RODAPÉ  */
+.desktop-5-child {
+  	position: absolute;
+  	top: 90px;
+  	left: -0.200px;
+  	background-color:#FFCCCCCC;
+	
+  	/* width:2099px;
+  	height: 2000px; */
+	
+}
+/* FIM DO RODAPÉ  */
+
+/* FUNDO DO MENU */
+.group-child {
+  	position: sticky;
+  	top: 0px;
+  	left: 0px;
+  	width: 2099px;
+  	height: 90px;
+	
+}
+/* FIM FUNDO DO MENU */
+
+.home a {color: #000;
+text-decoration: none;
+transition: text-decoration 0.3s;
+}
+
+.home a:hover{text-decoration: underline;}
+.home {
+  	position: absolute;
+  	top: 33px;
+  	left: 1490px;
+  	display: inline-block;
+  	width: 108.1px;
+  	height: 24.4px;
+  	cursor: pointer;
+
+}
+
+.trabalhos a {color: #000;
+text-decoration: none;
+transition: text-decoration 0.3s;}
+
+.trabalhos a:hover{text-decoration: underline;}
+.trabalhos {
+  	position: absolute;
+  	top: 33px;
+  	left: 1580px;
+  	display: inline-block;
+  	width: 125.1px;
+  	height: 19.6px;
+	
+}
+.sobre a {color: #000;
+	text-decoration: none;
+transition: text-decoration 0.3s;}
+
+.sobre a:hover{text-decoration: underline;}
+.sobre {
+  	position: absolute;
+  	top: 33px;
+  	left: 1710px;
+  	display: inline-block;
+  	width: 108.1px;
+  	height: 24.4px;
+  	cursor: pointer;
+	text-decoration: none;
+
+}
+
+.contato a{color:black;
+text-decoration: none;
+transition: text-decoration 0.3s;}
+
+.contato a:hover{text-decoration: underline;}
+.contato {
+  	position: absolute;
+  	top: 33px;
+  	left: 1795px;
+  	display: inline-block;
+  	width: 108.1px;
+  	height: 24.4px;
+  	cursor: pointer;
+
+
+}
+
+/* TEXTO DO MENU  */
+.vector-parent {
+  	position: absolute;
+  	top: 0px;
+  	left: 15px;
+  	width: 2095px;
+  	height: 90px;
+	
+}
+/* FIM DO TXT DO MENU */
+
+/* LINHA DO PRETA DO MENU  */
+.group-item {
+  	position: absolute;
+  	top: 89.5px;
+  	left: -0.5px;
+  	border-top: 1px solid #000;
+  	box-sizing: border-box;
+  	width: 2095px;
+  	height: 1px;
+  	transform:  rotate(-0.1deg);
+  	transform-origin: 0 0;
+	text-decoration: none;
+}
+/* FIM DA LINHA PRETA MENU  */
+
+/* TAMANHO DA BOLA DA LOGO JPP */
+.group-inner {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	width: 80px;
+  	height: 69.1px;
+	text-decoration: none;
+}
+/* FIM DO TAMANHO DA BOLA JPP  */
+
+/* LINHA BRANCA DA LOGO JPP */
+.line-icon {
+  	position: absolute;
+  	top: 12.55px;
+  	left: 17.68px;
+  	width: 43.2px;
+  	height: 42.7px;
+  	object-fit: contain;
+}
+/* FIM DA LINHA BRANCA DA LOGO JPP */
+
+.j {
+  	position: absolute;
+  	top: 14.41px;
+  	left: 21.28px;
+  	display: inline-block;
+  	width: 18.9px;
+  	height: 19.8px;
+	color: white;
+}
+.pp {
+  	position: absolute;
+  	top: 32.37px;
+  	left: 40.17px;
+  	display: inline-block;
+  	width: 29.7px;
+  	height: 23.5px;
+	color: white;
+}
+/* LOGO DA PAGINA JPP */
+.vector-group {
+  	position: absolute;
+  	top: 10px;
+  	left: 43px;
+  	width: 2095px;
+  	height: 69.1px;
+  	cursor: pointer;
+  	font-size: 25px;
+  	color: #fff;
+  	font-family: Italianno;
+	text-decoration: none;
+}
+/* FIM DA LOGO JPP */
+
+/* MENU  */
+.group-parent { 
+  	position: absolute;
+	display: flex;
+  	top: 0px;
+  	left: -30px;
+	float: right;
+  	/* width: 2095px; */
+  	/* height: 90px; */
+  	font-size: 1.2rem;
+  	font-family: Inter;
+	text-decoration: none;
+	
+}
+.desktop-5-item {
+  	position: absolute;
+  	top: 2021px;
+  	left: -15px;
+  	width: 1455px;
+  	height: 74px;
+  	object-fit: cover;
+}
+.desktop-5-inner {
+  	position: absolute;
+  	top: 155px;
+  	left: 177px;
+  	border-radius: 16px;
+  	background-color: #ffb1cd;
+  	width: 535px;
+  	height: 484px;
+	
+}
+
+
+/* FOTO DO CARTAZ DE GATO */
+.cartaz-1-icon {
+  	position: absolute;
+  	top: 143px;
+  	left: 265px;
+  	width: 365px;
+  	height: 514px;
+  	object-fit: cover;
+}
+/* FIM DA FOTO DO CARTAZ DE GATO */
+
+/* TEXTO DO CARTAZ GATOS */
+.cartaz-home-is {
+  	position: absolute;
+  	top: 644px;
+  	left: 356px;
+  	white-space: pre-wrap;
+  	display: inline-block;
+  	width: 251px;
+  	height: 37px;
+}
+/* FIM DO TEXTO DO CARTAZ GATOS */
+
+/* FUNDO DO GATO LOWPOLY */
+.rectangle-div {
+  	position: absolute;
+  	top: 763px;
+  	left: 175px;
+  	border-radius: 16px; 
+    background-color: #ffb1cd; 
+  	width: 535px;
+  	height: 365px;
+}
+/* FIM DO FUNDO GATO LOWPOLY */
+
+/* TEXTO DO GATO LOWPOLY */
+.gato-low-poly {
+  	position: absolute;
+  	top: 1134px;
+  	left: 402px;
+  	display: inline-block;
+  	width: 89px;
+  	height: 24px;
+}
+/* FIM DO TEXTO GATO LOWPOLY */
+
+/* FOTO DO GATO LOWPOLY  */
+.gato-2-1 {
+  	position: absolute;
+  	top: 723px;
+  	left: 192px;
+  	width: 501px;
+  	height: 477px;
+  	object-fit: cover;
+}
+/* FIM DA FOTO LOWPOLy  */
+
+/* BORDA DO TRAB LINHAS E FORMAS */
+.desktop-5-child1 {
+  	position: absolute;
+  	top: 1261px;
+  	left: 174px;
+  	border-radius: 16px;
+  	background-color: #ffb1cd;
+  	width: 535px;
+  	height: 539px;
+}
+/* FIM DA BORDA DO TRAB LINHAS E FORMAS */
+
+/* FOTO DO TRABALHO LINHAS E FORMAS  */
+.linhas-1-icon {
+  	position: absolute;
+  	top: 1275px;
+  	left: 252px;
+  	width: 380px;
+  	height: 511px;
+  	object-fit: cover;
+}
+/* FIM DA FOTO LINHAS E FORMAS  */
+
+/* TEXTO DO TRABALHO LINHAS E FORMAS  */
+.ilustrao-com-linhas {
+  	position: absolute;
+  	top: 1802px;
+  	left: 348px;
+  	display: inline-block;
+  	width: 279px;
+  	height: 24px;
+}
+/* FIM DO TEXTO DO TRABALHO DE LINHAS E FORMAS  */
+
+/* TEXTO DO TRABALHO DO VINHO  */
+.trabalho-acadmico-de {
+  	position: absolute;
+  	top: 639px;
+  	left: 1302px;
+  	display: inline-block;
+  	width: 256px;
+  	height: 29px;
+}
+/* FIM DO TEXTO DO TRABALHO DO VINHO  */
+
+/* POSIÇAO DO TRABALHO DO VINHO  */
+.fundovinho{position: absolute;
+	top:155px;
+	left: 1092px;
+	display: inline-block;
+	width: 631px;
+	height: 484px;
+    border-radius:16px;
+	background-color: #ffb1cd;}
+
+.rectangle-icon {
+  	position: absolute;
+  	top: 155px;
+  	left: 747px;
+  	border-radius: 16px;
+  	width: 631px;
+  	height: 484px;
+	
+}
+.vinho-1-icon {
+  	position: absolute;
+  	top: 189px;
+  	left: 1102px;
+  	width: 610px;
+  	height: 407px;
+  	object-fit: cover;
+}
+/* FIM DA POSIÇAO DO TRABALHO DO VINHO  */
+
+/* BORDA DO TRABALHO CARTAZ PETSHOP */
+.desktop-5-child2 {
+  	position: absolute;
+  	top: 763px;
+  	left: 1095px;
+  	border-radius: 16px;
+  	background-color: #ffb1cd;
+  	width: 633px;
+  	height: 365px;
+}
+/* FIM DA BORDA DO TRABALHO DO PETSHOP */
+
+/* POSIÇAO DA FOTO DO PETSHOP */
+
+/* TEXTO DA FOTO PETSHOP */
+.cartaz-de-pet {
+  	position: absolute;
+  	top: 1134px;
+  	left: 1356px;
+  	display: inline-block;
+  	width: 160px;
+  	height: 19px;
+}
+/* FIM DO TEXTO PETSHOP */
+
+.petshop-1-icon {
+  	position: absolute;
+  	top: 773px;
+  	left: 1109px;
+  	width: 605px;
+  	height: 340px;
+  	object-fit: cover;
+}
+/* FIM DA POSIÇAO DA FOTO DO PETSHOP */
+
+/* BORDA DO TRABALHO DE AIRNBNB */
+.desktop-5-child3 {
+  	position: absolute;
+  	top: 1254px;
+  	left: 1139px;
+  	border-radius: 16px;
+  	background-color: #ffb1cd;
+  	width: 535px;
+  	height: 552px;
+}
+/* FIM DA BORDA DO TRAB AIRBNB */
+
+/* FOTO E TEXTO DO TRABALHO DO AIRBNB */
+.propaganda-de-viagem {
+  	position: absolute;
+  	top: 1806px;
+  	left: 1345px;
+}
+/* FIM DE FOTO E TEXTO DO TRABALHO DO AIRBNB */
+
+/* POSIÇAO DA FOTO DO TRAB AIRBNB */
+.formas-1-1 {
+  	position: absolute;
+  	top: 1280px;
+  	left: 1210px;
+  	width: 405px;
+  	height: 506px;
+  	object-fit: cover;
+}
+/* FIM DA POSIÇAO DA FOTO DO TRAB AIRBNB */
+
+/* FONTES, FUNDO DO MENU, E MARGEM */
+.group-icon {
+  	position: absolute;
+	bottom: 20px;
+  	top: 1930px;
+  	left: 1837px;
+	right: 2020px;
+	z-index: 99;
+  	width: 44.9px;
+  	height: 46px;
+	cursor: pointer; 
+	
+}
+/* FIM DE FONTES, FUNDO DO MENU E MARGEM */
+
+/* FONTES DOS TRABALHOS, POSIÇAO DO GMAIL E FUNDO DO SITE */
+.desktop-5 {
+  	width: 120%;
+  	position: relative;
+  	/* background-color: #FEDFDF; */
+  	height: 2095px;
+	right: 50%;
+  	overflow: hidden;
+  	text-align: left;
+  	font-size: 20px;
+  	color: #000;
+
+  	font-family: 'Alumni Sans';
+}
+/* FIM FONTES DOS TRAB, POSIÇAO DO GMAIL, POSIÇAO DO RODAPÉ, GMAIL E FUNDO DO SITE */
+
+
+
+/* CLASSES RODAPÉ  */
+
+.linhapreta {
+  	position: absolute;
+  	top: 2008px;
+  	left: 0px;
+  	border-top: 1px solid #000;
+  	box-sizing: border-box;
+  	width: 2095px;
+  	height: 1px;
+  	transform:  rotate(-0.1deg);
+  	transform-origin: 0 0;
+	text-decoration: none;}
+
+.gmail {
+  	position: absolute;
+  	top: 2026.3px;
+  	left: 805px;
+  	border-radius: 21px;
+  	width: 54px;
+  	height: 54px;
+  	object-fit: cover;
+	transition: transform 0.6s;
+
+}
+.instagram {
+  	position: relative;
+  	top: 1930px;
+  	left: 910px;
+	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  	border-radius: 23px;
+  	width: 48px;
+  	height: 48px;
+  	object-fit: contain;
+	transition: transform 0.6s;
+
+}
+.ellipse-div {
+  	position: absolute;
+  	top: 2026px;
+  	left: 1010px;
+  	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  	border-radius: 50%;
+  	background-color: #ffb1cd;
+  	width: 49px;
+  	height: 45.9px;
+	transition: transform 0.6s;
+
+}
+.behance {
+  	position: absolute;
+  	top: 2028px;
+  	left: 1013px;
+  	width: 43px;
+  	height: 43px;
+  	object-fit: cover;
+	transition: transform 0.6s;}
+
+
+
+
+.rectangle-icon {
+    position: absolute;
+    top: 2009px;
+    left: -7.900px;
+	right: -7.900px;
+    width: 2095px;
+	height: 100px;
+    /* height: 1000px; */
+	border-radius: 0%;
+    background-color: #FEDFDF;
+}
+
+
+.behance:hover{transform: scale(1.1);}
+ 
+.gmail:hover{transform: scale(1.1);}
+ 
+.instagram:hover{transform: scale(1.1);} 
+ 
+.ellipse-div:hover{transform: scale(1.1);} 
+/* FIM CLASSES RODAPÉ */
+
+
+/* RESPONSIVIDADE TABLET */
+
+@media(max-width:1169px){
+
+body{width: 930px;}
+
+.desktop-5{width: 1110px;
+height: 2110px;
+right: 1200px;}
+
+.group-child{width: -2px;
+height: 90px;}
+
+.home{width: 16px;
+height: 19px;
+left: 678px;
+font-size: 18px;}
+
+.trabalhos{width: 16px;
+height: 19px;
+left: 775px;
+font-size: 18px;}
+
+.sobre{width: 16px;
+height: 19px;
+left: 900px;
+font-size: 18px;}
+
+.contato{width:16px;
+height: 19px;
+left: 990px;
+font-size: 18px;
+}
+
+/* PROJETOS */
+
+/* CARTAZ */
+.desktop-5-inner{width: 440px;
+height: 399px;
+left: 60px;
+}
+
+.cartaz-1-icon{width: 300px;
+height: 400px;
+left: 132px;
+top:156px}
+
+.cartaz-home-is{left:194px;
+font-size: 18px;
+top:560px;}
+/* FIM DO CARTAZ */
+
+/* LOWPOLY */
+.rectangle-div{width: 444px;
+height: 310px;
+left: 65px;}
+
+.gato-2-1{width:410px;
+height:300px;
+left: 82px;
+top:780px;}
+
+.gato-low-poly{left: 252px;
+	top:1080px;
+	font-size: 18px;
+}
+/* FIM DO LOWPOLY */
+
+/* LINHAS E FORMAS */
+.desktop-5-child1{width: 430px;
+height:530px;
+left: 77px;}
+
+.linhas-1-icon{width:358px;
+	height: 500px;
+left: 116px;}
+
+.ilustrao-com-linhas{left:210px;
+font-size: 18px;
+top:1800px;}
+/* FIM DO LINHAS E FORMAS */
+
+/* TRABALHO VINHO */
+.fundovinho{left: 555px;
+width: 506px;
+height: 400px;
+top: 155px;}
+
+.vinho-1-icon{left:564px;
+width: 488px;
+height: 330px;}
+
+.trabalho-acadmico-de{left:708px;
+top: 560px;
+font-size: 18px;}
+/* FIM TRABALHO VINHO */
+
+/* PETSHOP */
+.desktop-5-child2{width: 500px;
+height: 310px;
+left: 560px;}
+
+.petshop-1-icon{width: 485px;
+height: 260px;
+left:567px;
+top:788px;}
+
+.cartaz-de-pet{left:753px;
+top:1080px;
+font-size: 18px;}
+
+/* FIM DO PETSHOP */
+
+/* AIRBNB */
+.desktop-5-child3{width: 430px;
+height: 530px;
+left:599px;
+top:1260px;}
+
+
+.formas-1-1{left:615px;
+width: 400px;
+height: 490px;}
+
+.propaganda-de-viagem{left:743px;
+top:1796px;
+font-size: 18px;}
+
+
+.group-icon{left:1018px;
+width: 100px;
+height: 42px;
+top:1946px}
+
+
+.gmail{left:428px;}
+
+.instagram{left: 540px;}
+
+.behance{left: 647px;}
+
+.ellipse-div{left:645px;}
+}
+
+

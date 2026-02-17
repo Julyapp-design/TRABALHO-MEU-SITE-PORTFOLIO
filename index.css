@@ -1,0 +1,311 @@
+/* Estilos Gerais */
+body {
+    margin: 0;
+    font-family: 'Alumni Sans SC', sans-serif;
+    color: #000;
+    text-align: left;
+    overflow-x: hidden;
+}
+
+/* Container Principal */
+.desktop-6 {
+    background-color: #FFCCCCCC;
+    min-height: 100vh;
+    padding-bottom: 5rem; 
+    position: relative;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Fundo da Seção Principal */
+.desktop-6-child {
+    background-color: #FFD6D6;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* Estilos do Cabeçalho */
+header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #FEDFDF;
+    border-bottom: 1px solid #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    box-sizing: border-box;
+}
+
+.vector-group {
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 80px; 
+    height: 69.1px; 
+}
+
+.group-item {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 80px;
+    height: 69.1px;
+}
+
+.group-inner {
+    position: absolute;
+    top: 12.55px;
+    left: 17.68px;
+    width: 43.2px;
+    height: 42.7px;
+    object-fit: contain;
+}
+
+.j, .pp {
+    position: absolute;
+    color: #fff;
+    font-family: 'Italianno', cursive;
+}
+
+.j {
+    top: 14.41px;
+    left: 21.28px;
+    font-size: 25px;
+}
+
+.pp {
+    top: 32.37px;
+    left: 40.17px;
+    font-size: 25px;
+}
+
+
+/* Links de Navegação */
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: #000;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-family: 'Inter', sans-serif;
+    transition: text-decoration 0.3s;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Seção de Conteúdo Principal */
+.content-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4rem 2rem;
+    box-sizing: border-box;
+    text-align: center;
+    flex-grow: 1; 
+    justify-content: center;
+}
+
+.info-column {
+    margin-bottom: 3rem;
+    text-align: left;
+    width: 100%;
+    padding-left: 2rem;
+}
+
+.design-grfico, .portflio1 {
+    font-size: 1rem;
+    font-family: 'Alumni Sans SC';
+}
+
+.portflio {
+    font-size: 5rem;
+    font-family: 'Alfa Slab One', serif;
+    margin: 0.5rem 0;
+}
+
+.julya-panucci-paschoal {
+    font-size: 1rem;
+    margin-top: 0.5rem;
+}
+
+.ver-projetos-container {
+    background-color: #ffb1cd;
+    border-radius: 9px;
+    width: 250px; 
+    height: 47px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.ver-projetos {
+    color: #000;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.ver-projetos:hover {
+    color: #333;
+}
+
+
+/* Seção de Imagem */
+.image-column {
+    background-color: #ffb1cd;
+    border-radius: 16px;
+    padding: 1rem;
+    box-sizing: border-box;
+    width: 90%;
+    max-width: 30rem;
+    position: relative;
+    margin-top: 2rem; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.rosto-de-perfil-1-1 {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.pster-de-rosto {
+    position: absolute;
+	top:772px;
+	right: 10px;
+	width: 120px;
+	bottom: 2rem;
+    right: 2rem;
+    font-size: 1.0rem;
+    color: #000;
+}
+
+/* Rodapé */
+footer {
+    background-color: #FEDFDF;
+    width: 100%;
+    height: auto; 
+    padding: 1rem 0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid #000;
+    box-sizing: border-box;
+    position: relative; 
+}
+
+.social-icons-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem; 
+}
+
+.social-icon-gmail{background-color: none;
+top:20px;
+left: 40px;}
+
+
+
+.social-icon-wrapper {
+    background-color: #ffb1cd; 
+    border-radius: 50%;
+    width: 50px; 
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-icon {
+    width: 25px; 
+    height: 25px;
+    transition: transform 0.3s;
+}
+
+.social-icon:hover {
+    transform: scale(1.1);
+}
+
+.gmail {
+    width: 55px; 
+    height: 55px;
+    border-radius: 50%; /* Adicionado para garantir que o ícone do Gmail seja redondo */
+}
+
+.instagram {
+    width: 52px;
+    height: 52px;
+	    border-radius: 50%; /* Adicionado para arredondar a borda do ícone do Instagram */
+}
+
+.behance {
+    width: 43px; 
+    height: 43px;
+	align-items: center;
+    border-radius: 50%; /* Ajuste para o ícone do Behance */
+}
+
+/* Media Queries para Responsividade */
+@media (min-width: 768px) {
+    .content-section {
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        text-align: left;
+    }
+
+    .info-column {
+        width: 40%;
+        margin-bottom: 0;
+        padding-left: 0;
+    }
+
+    .image-column {
+        width: 45%;
+        margin-top: 0;
+    }
+
+    .portflio {
+        font-size: 7rem;
+    }
+    .design-grfico, .portflio1 {
+        font-size: 1.2rem;
+    }
+    .julya-panucci-paschoal {
+        font-size: 1.2rem;
+    }
+    .pster-de-rosto {
+        font-size: 0.8rem;
+    }
+}
+
+@media (min-width: 1200px) {
+    .content-section {
+        padding: 6rem 4rem;
+    }
+    .portflio {
+        font-size: 9rem;
+    }
+    .image-column {
+        max-width: 35rem;
+    }
+}

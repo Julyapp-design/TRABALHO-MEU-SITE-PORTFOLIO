@@ -1,0 +1,339 @@
+/* Estilos Gerais */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: #000;
+    text-align: left;
+    box-sizing: border-box; 
+    overflow-x: hidden;
+}
+
+/* Container Principal */
+.desktop-3 {
+    background-color: #FFCCCCCC;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo da Seção Principal */
+.desktop-3-child {
+    background-color: #FFD6D6;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* Estilos do Cabeçalho */
+header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #FEDFDF;
+    border-bottom: 1px solid #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    box-sizing: border-box;
+}
+
+/* Estilos do logo */
+.vector-group {
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 80px;
+    height: 69.1px;
+}
+
+.group-inner, .line-icon, .j, .pp {
+    position: absolute;
+}
+
+.group-inner {
+    top: 0;
+    left: 0;
+    width: 80px;
+    height: 69.1px;
+}
+
+.line-icon {
+    top: 12.55px;
+    left: 17.68px;
+    width: 43.2px;
+    height: 42.7px;
+    object-fit: contain;
+}
+
+.j {
+    top: 14.41px;
+    left: 21.28px;
+    font-size: 25px;
+    color: #fff;
+    font-family: 'Italianno', cursive;
+}
+
+.pp {
+    top: 32.37px;
+    left: 40.17px;
+    font-size: 25px;
+    color: #fff;
+    font-family: 'Italianno', cursive;
+}
+
+/* Links de Navegação */
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: #000;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-family: 'Inter', sans-serif;
+    transition: text-decoration 0.3s;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Seção de Conteúdo Principal */
+.content-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4rem 2rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.about-me-section, .softwares-section {
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+/* Título e Estrelas na mesma linha, centralizados */
+.title-and-stars {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-family: "Arya";
+    margin: 0;
+}
+
+.stars-icon {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.stars-icon .star {
+    width: 20px;
+    height: 20px;
+}
+
+.main-content-row {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 2rem;
+	width: 100%;
+	max-width: 1200px;
+	margin-bottom: 3rem;
+}
+
+.info-card-container, .profile-section {
+    width: 100%;
+    max-width: 500px;
+}
+
+.info-card {
+    background-color: #ffb1cd;
+    border-radius: 22px;
+    padding: 2rem;
+    text-align: left;
+}
+
+.ol-me-chamo {
+    margin: 0;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    font-family: 'Arya', sans-serif;
+}
+
+.software-icons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.software-photo{width: 60px;
+    height: 60px;
+    display: flex;
+    margin-top: -4px;
+    transition: transform 0.3s;
+}
+ 
+.software-figma{width: 48px;
+    height: 48px;
+    display: flex;
+    transition: transform 0.3s;}
+
+.software-icon {
+    width: 50px;
+    height: 50px;
+    /* object-fit: contain; */
+    transition: transform 0.3s;
+}
+
+/* Estilização da foto de perfil com a borda */
+.profile-image-container {
+    width: 290px;
+    height: 290px;
+    border: 15px solid #ffb1cd; /* Borda rosa circular */
+    border-radius: 50%;
+    display: flex;
+  
+    position: relative;
+    right: -62px;
+     /* float:right; */
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.profile-image {
+    width: 290px;
+    height: 290px;
+    object-fit: cover;
+    position: relative;
+     right: -0.1px; 
+    /* border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); */
+}
+
+/* Rodapé */
+footer {
+    background-color: #FEDFDF;
+    width: 100%;
+    height: auto; 
+    padding: 1rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid #000;
+    box-sizing: border-box;
+    position: relative;
+    margin-top: auto; 
+}
+
+.social-icons-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+        transition: transform 0.3s;
+}
+
+.social-icon-wrapper {
+    background-color: #ffb1cd;
+    border-radius: 50%;
+    width: 49px;
+    height: 49px;
+    /* /* display: flex; */
+    position: relative;     
+    top:0.4px;
+    justify-content: center;
+    align-items: center;
+}
+
+/* .imgsocial-icon-gmail{width: 80px;
+height: 80px;
+display: flex;
+position: relative;
+top:-2px;
+transition: transform 0.3s;} */
+
+.social-icon-gmail{    width: 50px; /* TAMANHO CORRIGIDO */
+    height: 50px; /* TAMANHO CORRIGIDO */
+    position: relative;
+    top: 1px;
+    border-radius: 50%;
+}
+
+.imgsocial-gmail{width: 80px;
+height: 80px;
+display: flex;
+position: relative;
+transform: translateX(-50px);
+margin-top: 22px;
+}
+.social-icon-insta{
+    position: relative;
+    width: 50px;
+height: 50px;
+top:2px;}
+
+.social-icon-behance{position: relative;
+    width: 49px;
+    height: 49px;
+margin-top:-0.1px;
+transition: transform 0.6s;}
+
+.social-icon {
+        width: 50px; /* TAMANHO CORRIGIDO */
+    height: 50px; /* TAMANHO CORRIGIDO */
+    position: relative;
+    top: -2px;
+    border-radius: 50%;
+}
+
+
+
+.software-photo:hover{transform: scale(1.1);}
+ 
+.software-figma:hover{transform: scale(1.1);}
+ 
+.software-icon:hover{transform: scale(1.1);}
+ 
+/* .social-icon:hover {
+    transform: scale(1.1);
+} */
+/*
+.social-icon-behance:hover{transform: scale(1.1);}
+ 
+.imgsocial-gmail:hover{transform: scale(1.1);}
+ 
+.social-icon-wrapper:hover{transform: scale(1.1);} */
+ 
+.social-icons-container:hover{transform: scale(1.1);}
+ 
+
+
+
+/* Media Queries para Responsividade */
+@media (min-width: 768px) {
+    .main-content-row {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+}
